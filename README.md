@@ -4,12 +4,6 @@ Exploratory data analysis identifying the profile of bank customers who
 are likely to churn, based on personal characteristics and banking
 product usage patterns.
 
-> **Note on data:** this project uses a training dataset provided by
-> **Yandex Practicum** (Data Analyst program) as part of a learning
-> simulation. The dataset and project brief were provided by Yandex
-> Practicum; all data cleaning, correlation analysis, and conclusions
-> below were built and written independently.
-
 **Notebook:** [`EDA_Metanbank_full.ipynb`](./EDA_Metanbank_full.ipynb)
 
 ---
