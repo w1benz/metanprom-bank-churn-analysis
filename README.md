@@ -148,9 +148,7 @@ intuitive candidates, they didn't hold up in the data.
    double that of the other two cities, suggesting a local, addressable
    cause (competition, service quality, local offering) rather than a
    company-wide issue.
-5. **Consider further segmentation** — a deeper breakdown (e.g. combining
-   age, product count, and region) could sharpen targeting beyond these
-   individual-factor findings.
+5. **Consider further segmentation** — a deeper breakdown (e.g. combining age, product count, and region) could sharpen targeting beyond these individual-factor findings.
 
 ---
 
